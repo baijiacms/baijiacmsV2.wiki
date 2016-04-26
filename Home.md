@@ -1,5 +1,4 @@
 # 百家cms微商城使用说明
-![](https://github.com/baijiacms/baijiacms.github.com/raw/master/image/logo/1.png)
 ***
 
 ## 安装使用
