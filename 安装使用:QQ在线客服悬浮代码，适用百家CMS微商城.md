@@ -7,8 +7,6 @@
 代码如下，直接复制下面的代码，记得把“您的QQ号码”改成自己的客服QQ号码，任何QQ号码都可以。
 
 代码如下：
-
-
 `<div style="position:fixed;right:5px;bottom:70px;"><div 
 id="to_user_list" 
 style="color:#323232;outline-style:none;text-decoration:none;width:78px;display:block;height:16px;padding:7px
