@@ -1,5 +1,4 @@
 # 百家cms微商城使用说明
-***
 
 ## 安装使用
 * [百家CMS微商城详细介绍](https://github.com/baijiacms/baijiacms/wiki/%E5%AE%89%E8%A3%85%E4%BD%BF%E7%94%A8:%E7%99%BE%E5%AE%B6CMS%E5%BE%AE%E5%95%86%E5%9F%8E%E8%AF%A6%E7%BB%86%E4%BB%8B%E7%BB%8D)
