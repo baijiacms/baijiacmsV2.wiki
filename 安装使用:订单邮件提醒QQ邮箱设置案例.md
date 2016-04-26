@@ -1,1 +1,1 @@
-订单邮件提醒QQ邮箱设置案例
+![](https://github.com/baijiacms/baijiacms.github.com/raw/master/image/11/1.png)
