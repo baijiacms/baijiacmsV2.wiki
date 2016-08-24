@@ -6,7 +6,7 @@
 * [微商城服务器推荐指南](https://github.com/baijiacms/baijiacms/wiki/%E5%AE%89%E8%A3%85%E4%BD%BF%E7%94%A8:%E5%BE%AE%E5%95%86%E5%9F%8E%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%8E%A8%E8%8D%90%E6%8C%87%E5%8D%97)
 * [微信快捷登陆配置说明](https://github.com/baijiacms/baijiacms/wiki/%E5%AE%89%E8%A3%85%E4%BD%BF%E7%94%A8:%E5%BE%AE%E4%BF%A1%E5%BF%AB%E6%8D%B7%E7%99%BB%E9%99%86%E9%85%8D%E7%BD%AE%E8%AF%B4%E6%98%8E)
 * [微信支付接口配置教程](https://github.com/baijiacms/baijiacms/wiki/%E5%AE%89%E8%A3%85%E4%BD%BF%E7%94%A8:%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3%E9%85%8D%E7%BD%AE%E6%95%99%E7%A8%8B)
-* [支付宝服务窗配置教程](https://github.com/baijiacms/baijiacms/wiki/%E5%AE%89%E8%A3%85%E4%BD%BF%E7%94%A8:%E5%BE%AE%E5%95%86%E5%9F%8E%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%8E%A8%E8%8D%90%E6%8C%87%E5%8D%97)
+* [支付宝服务窗配置教程](https://github.com/baijiacms/baijiacmsV2/wiki/%E5%AE%89%E8%A3%85%E4%BD%BF%E7%94%A8:%E6%94%AF%E4%BB%98%E5%AE%9D%E6%9C%8D%E5%8A%A1%E7%AA%97%E9%85%8D%E7%BD%AE%E6%95%99%E7%A8%8B)
 * [QQ在线客服悬浮代码，适用百家CMS微商城](https://github.com/baijiacms/baijiacms/wiki/%E5%AE%89%E8%A3%85%E4%BD%BF%E7%94%A8:QQ%E5%9C%A8%E7%BA%BF%E5%AE%A2%E6%9C%8D%E6%82%AC%E6%B5%AE%E4%BB%A3%E7%A0%81%EF%BC%8C%E9%80%82%E7%94%A8%E7%99%BE%E5%AE%B6CMS%E5%BE%AE%E5%95%86%E5%9F%8E)
 * [微商城首页等页面访问链接说明](https://github.com/baijiacms/baijiacms/wiki/%E5%AE%89%E8%A3%85%E4%BD%BF%E7%94%A8:%E5%BE%AE%E5%95%86%E5%9F%8E%E9%A6%96%E9%A1%B5%E7%AD%89%E9%A1%B5%E9%9D%A2%E8%AE%BF%E9%97%AE%E9%93%BE%E6%8E%A5%E8%AF%B4%E6%98%8E)
 * [微信快速关注 一键关注公众号设置教程](https://github.com/baijiacms/baijiacms/wiki/%E5%AE%89%E8%A3%85%E4%BD%BF%E7%94%A8:%E5%BE%AE%E4%BF%A1%E5%BF%AB%E9%80%9F%E5%85%B3%E6%B3%A8-%E4%B8%80%E9%94%AE%E5%85%B3%E6%B3%A8%E5%85%AC%E4%BC%97%E5%8F%B7%E8%AE%BE%E7%BD%AE%E6%95%99%E7%A8%8B)
